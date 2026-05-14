@@ -1,0 +1,58 @@
+[
+  {
+    "english": "Photosynthesis",
+    "kannada": "ಪ್ರಕಾಶಸಂಶ್ಲೇಷಣೆ",
+    "meaning": "Process used by plants to make food.",
+    "explanationEnglish": "Plants use sunlight, water and carbon dioxide to prepare food.",
+    "explanationKannada": "ಸಸ್ಯಗಳು ಸೂರ್ಯನ ಬೆಳಕು, ನೀರು ಮತ್ತು ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಬಳಸಿ ಆಹಾರ ತಯಾರಿಸುತ್ತವೆ.",
+    "subject": "science"
+  },
+  {
+    "english": "Gravity",
+    "kannada": "ಗುರುವಾಕರ್ಷಣೆ",
+    "meaning": "Force that pulls objects toward Earth.",
+    "explanationEnglish": "Gravity causes objects to fall toward the ground.",
+    "explanationKannada": "ಗುರುವಾಕರ್ಷಣೆಯಿಂದ ವಸ್ತುಗಳು ಭೂಮಿಯ ಕಡೆ ಬೀಳುತ್ತವೆ.",
+    "subject": "science"
+  },
+  {
+    "english": "Energy",
+    "kannada": "ಶಕ್ತಿ",
+    "meaning": "Ability to do work.",
+    "explanationEnglish": "Energy helps humans and machines perform tasks.",
+    "explanationKannada": "ಶಕ್ತಿ ಕೆಲಸ ಮಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+    "subject": "science"
+  },
+  {
+    "english": "Addition",
+    "kannada": "ಸೇರಿಕೆ",
+    "meaning": "Process of adding numbers.",
+    "explanationEnglish": "Addition combines two or more numbers together.",
+    "explanationKannada": "ಸಂಖ್ಯೆಗಳನ್ನು ಸೇರಿಸುವ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಸೇರಿಕೆ ಎಂದು ಕರೆಯುತ್ತಾರೆ.",
+    "subject": "maths"
+  },
+  {
+    "english": "Subtraction",
+    "kannada": "ವಿಯೋಜನೆ",
+    "meaning": "Process of taking away numbers.",
+    "explanationEnglish": "Subtraction removes one number from another.",
+    "explanationKannada": "ಒಂದು ಸಂಖ್ಯೆಯಿಂದ ಮತ್ತೊಂದು ಸಂಖ್ಯೆಯನ್ನು ಕಡಿತಗೊಳಿಸುವುದು.",
+    "subject": "maths"
+  },
+  {
+    "english": "Profit",
+    "kannada": "ಲಾಭ",
+    "meaning": "Money gained in business.",
+    "explanationEnglish": "Profit occurs when income is greater than expenses.",
+    "explanationKannada": "ಖರ್ಚಿಗಿಂತ ಆದಾಯ ಹೆಚ್ಚು ಬಂದಾಗ ಲಾಭ ಉಂಟಾಗುತ್ತದೆ.",
+    "subject": "commerce"
+  },
+  {
+    "english": "Loss",
+    "kannada": "ನಷ್ಟ",
+    "meaning": "Money lost in business.",
+    "explanationEnglish": "Loss occurs when expenses are greater than income.",
+    "explanationKannada": "ಆದಾಯಕ್ಕಿಂತ ಖರ್ಚು ಹೆಚ್ಚು ಬಂದಾಗ ನಷ್ಟ ಉಂಟಾಗುತ್ತದೆ.",
+    "subject": "commerce"
+  }
+]
